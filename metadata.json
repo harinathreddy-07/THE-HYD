@@ -1,0 +1,8 @@
+{
+  "name": "Remix THE HYD",
+  "description": "An endless open-world 3D action-life simulation set in Hyderabad and Secunderabad with live spline showcase, authentic districts, Indian vehicles, grounded combat, 9-language localization, and permadeath succession.THIS GAME IS DESIGNED BY HARINATH REDDY ALGUVELLY.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Cinzel", "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Bengali", "Noto Nastaliq Urdu", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Bengali", "Noto Nastaliq Urdu", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0e1217;
+  color: #f3efe6;
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-layer {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.hud-btn {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, opacity 140ms ease;
+}
+
+.hud-btn:active {
+  transform: scale(0.93);
+}
+
+/* Custom hairline range slider for showcase spline */
+input[type="range"].spline-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].spline-range::-webkit-slider-runnable-track {
+  height: 2px;
+  background: rgba(243, 239, 230, 0.28);
+  border-radius: 999px;
+}
+
+input[type="range"].spline-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #e5a93c;
+  border: 2px solid #0e1217;
+  box-shadow: 0 0 0 1px rgba(229, 169, 60, 0.6);
+}
+
+input[type="range"].spline-range::-moz-range-track {
+  height: 2px;
+  background: rgba(243, 239, 230, 0.28);
+  border-radius: 999px;
+}
+
+input[type="range"].spline-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #e5a93c;
+  border: 2px solid #0e1217;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-btn {
+    transition: none;
+  }
+}
